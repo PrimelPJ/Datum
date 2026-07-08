@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datum-core"
+version = "0.1.0"
+description = "Dependency-light localization core for Datum: masking, map matching, EKF fusion, tile client"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+aws = ["boto3>=1.28"]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+include = ["datum_core*"]
